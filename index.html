@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MLOps with Databricks</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f8f9fa;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+    header {
+      background-color: #083358;
+      color: white;
+      padding: 20px 40px;
+      text-align: center;
+    }
+    main {
+      max-width: 1000px;
+      margin: auto;
+      padding: 40px;
+      background: white;
+    }
+    section {
+      margin-bottom: 30px;
+    }
+    h2 {
+      color: #083358;
+    }
+    a {
+      color: #0077cc;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    img {
+      max-width: 100%;
+      border: 1px solid #ccc;
+      margin-top: 10px;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #e9ecef;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>MLOps Study with Databricks</h1>
+    <p>Exploring the full MLOps lifecycle using PySpark, MLflow, Feature Store, and Mosaic AI</p>
+  </header>
+
+  <main>
+    <section>
+      <h2><a href="01_Data_Engineering.html">1. Data Engineering (Bronze & Silver Layers)</a></h2>
+      <p>Built an ETL pipeline in PySpark to process raw data into structured layers, supporting ML workflows.</p>
+    </section>
+
+    <section>
+      <h2><a href="02_Feature_Engineering.html">2. Feature Engineering & Feature Store</a></h2>
+      <p>Engineered and managed features using Databricks Feature Store for training and inference consistency.</p>
+    </section>
+
+    <section>
+      <h2><a href="03_Model_Training.html">3. Model Training with MLflow & Hyperopt</a></h2>
+      <p>Tracked and optimized model training using MLflow and Hyperopt to identify best-performing models.</p>
+    </section>
+
+    <section>
+      <h2><a href="04_Model_Deployment.html">4. Model Deployment: Canary Strategy & Mosaic AI</a></h2>
+      <p>Used Mosaic AI and canary deployments to safely release models to production environments.</p>
+    </section>
+
+    <section>
+      <h2><a href="05_Test.html">5. Testing & Workflow Orchestration</a></h2>
+      <p>Implemented unit testing and used Databricks Workflows to orchestrate and automate end-to-end pipelines.</p>
+    </section>
+
+    <section>
+      <h2>Overall MLOps Workflow</h2>
+
+      <p>This diagram shows the entire workflow, connecting data, features, models, and deployment steps.</p>
+      <img src="images/workflow.png" alt="MLOps Workflow Diagram" />
+
+      <p>This diagram shows the result of running the workflow.</p>
+      <img src="images/job_result.png" alt="MLOps Workflow Result" />
+
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Your Name — MLOps with Databricks</p>
+  </footer>
+</body>
+</html>
